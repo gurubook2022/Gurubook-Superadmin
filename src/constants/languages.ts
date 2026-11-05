@@ -18,6 +18,13 @@ const LANGUAGES = [
     { title: "Pashto", isApproved: false, code: "ps", flag: "afghanistan" },
     { title: "Chinese", isApproved: false, code: "zh", flag: "china" },
     { title: "Hindi", isApproved: false, code: "hi", flag: "india" },
+    { title: "Vietnamese", isApproved: false, code: "vi", flag: "vietnam" },
+    { title: "Tamil", isApproved: false, code: "ta", flag: "india" },
+    { title: "Bengali", isApproved: false, code: "bn", flag: "bangladesh" },
+    { title: "Thai", isApproved: false, code: "th", flag: "thailand" },
+    { title: "Tigrinya", isApproved: false, code: "ti", flag: "eritrea" },
+    { title: "Ukrainian", isApproved: false, code: "uk", flag: "ukraine" },
+    { title: "Kurmanji Kurdish", isApproved: false, code: "ku", flag: "kurdistan" },
 ];
 
 
