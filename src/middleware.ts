@@ -8,6 +8,7 @@ const ADMIN_ONLY_PATHS = ["/overview", "/users", "/settings", "/billing-invoices
 const SUPERADMIN_ONLY_PATHS = [
     "/dashboard",
     "/admins",
+    "/invoices",
     "/analytics",
     "/media-management",
     "/notifications",

@@ -69,6 +69,12 @@ const superadminItems = [
     title: "SEPA Mandate",
     href: "/sepa-mandate",
     icon: ShieldCheckIcon,
+  },
+  {
+    id: "5d0f8a3e-7b21-4c6e-9a4f-3e2b1c0d9f87",
+    title: "Invoices",
+    href: "/invoices",
+    icon: ReceiptIcon,
   }
 ];
 

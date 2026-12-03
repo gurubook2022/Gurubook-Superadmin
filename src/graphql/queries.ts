@@ -36,19 +36,33 @@ export const GET_BKF_SOLO_QUESTION_DETAILS = `query GetBkfSoloQuestionDetails($_
 }`
 
 export const GET_INVOICES = `
-query Query {
-  getInvoices {
+query GetInvoices($userId: ID, $from: Float, $to: Float, $page: Int, $limit: Int) {
+  getInvoices(userId: $userId, from: $from, to: $to, page: $page, limit: $limit) {
+    items {
+      _id
+      userId
+      invoiceNumber
+      description
+      unitPrice
+      paymentMethod
+      snapshotSource
+      createdAt
+      name
+      email
+    }
+    page
+    limit
+    totalCount
+    totalAmount
+  }
+}`
+
+export const SEARCH_INVOICE_CUSTOMERS = `
+query SearchInvoiceCustomers($search: String!) {
+  searchInvoiceCustomers(search: $search) {
     _id
-    userId
-    description
-    invoiceNumber
-    unitPrice
-    vatPercentage
-    createdAt
-    updatedAt
     name
     email
-    address
   }
 }`
 
