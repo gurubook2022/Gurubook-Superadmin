@@ -257,14 +257,6 @@ const InvoicesView = () => {
                 <TableRow key={invoice._id}>
                   <TableCell className="font-medium">
                     {invoice.invoiceNumber}
-                    {invoice.snapshotSource === "BACKFILLED" && (
-                      <span
-                        className="ms-2 rounded bg-amber-100 px-1.5 py-0.5 text-xs text-amber-800"
-                        title="Issued before invoice details were saved. Name and address are the user's details at the time they were filled in."
-                      >
-                        backfilled
-                      </span>
-                    )}
                   </TableCell>
                   <TableCell>{formatDate(invoice.createdAt)}</TableCell>
                   <TableCell>
