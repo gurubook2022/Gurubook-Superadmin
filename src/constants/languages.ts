@@ -35,4 +35,9 @@ const LANGUAGES = [
 
 
 
-export { LANGUAGES }
+// Languages whose DL question translations are not available yet. Kept in sync
+// with DL_DISABLED_LANGUAGE_CODES in Gurubook-User/src/constants/languages.ts,
+// where DL users can't select them either.
+const DL_DISABLED_LANGUAGE_CODES = ["it", "fr", "el", "pl", "ro", "ru", "hr", "pt", "es", "tr", "ar"];
+
+export { LANGUAGES, DL_DISABLED_LANGUAGE_CODES }
